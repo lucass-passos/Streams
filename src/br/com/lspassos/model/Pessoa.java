@@ -1,4 +1,6 @@
-        class Pessoa {
+package br.com.lspassos.model;
+
+        public class Pessoa {
             String nome;
             String genero;
 
